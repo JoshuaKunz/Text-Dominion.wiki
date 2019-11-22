@@ -9,4 +9,4 @@ sentry, harbinger, cellar, vassal
 **tricky**: 
 chapel, mine, remodel, money lender, workshop, library, poacher, merchant
 **difficult**: 
-council room, bureaucrat, witch, militia, moat, throne room, bandit, poacher, artisan, 
+council room, bureaucrat, witch, militia, moat, throne room, bandit, artisan, 
